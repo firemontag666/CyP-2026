@@ -1,9 +1,13 @@
 #include <stdio.h>
 
 int main() {
-    char input[100],r;
-    scanf("%s",&input);
-    r=input[0];
-    printf("salida: %s", r);
+    int p, k=3,botin[8];
+    for (int l = 0; l < k; l++)
+        {
+            printf("el valor de l: %d \n",l);
+    
+        }
+        printf("el valor final de p: %d \n",p);
+    
     return 0;
 }
