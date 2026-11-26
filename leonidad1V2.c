@@ -1,15 +1,19 @@
 #include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
 
 int main(){
+    srand(time(NULL));
     //se piden inputs
     int n,k,turno,max=0,p,i=0;
-    printf("n(turnos) y k(turnos seguidos) ");
-    scanf("%d %d",&n, &k);
+    n=1000000;
+    k= rand() % (100000 - 1 + 1) + 1;
+
     int botin[n];
     printf("botin de cada turno,en orden ");
     for (int i = 0; i < n; i++)
     {
-       scanf("%d", &botin[i]);
+       botin[i]=rand();
     }
     
    //procesamiento
