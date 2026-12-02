@@ -2,7 +2,7 @@
 
 int main(){
     //se piden inputs
-    int n,q;
+    int n,q,p;
 
     printf("n(barrios) y q(consultas) ");
     scanf("%d %d",&n, &q);
@@ -17,21 +17,19 @@ int main(){
 
     for (int i = 0; i < q; i++)
     {
-        printf("consulta %d: l y r ",i);
-        scanf("%d %d",l[i],r[i]);
+        printf("consulta %d: l y r ",i+1);
+        scanf("%d ",&l[i]);
+        scanf("%d",&r[i]);
     }
     
     //procesamiento
-    for (int j = 0; j < n; j++){
+    for (int j = 0; j < q; j++){
         p=0;
-        for (int l = 0; l < k; l++){
-            p=p+botin[j+l];
+        for (int i = l[j]; i <= r[j]; i++){
+            p=p+ganancias[i];
         }
-        printf("Barrios ")
+        printf("Barrios %d..%d: %d\n",l[j],r[j],p);
     }
-
-    //se da el resultado
-    printf("Mejor racha: turno %d, botin = %d",turno,max);
 
 
 

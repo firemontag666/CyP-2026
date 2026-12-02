@@ -16,10 +16,8 @@ int main(){
     for (int j = 0; j < n; j++){
         p=0;
         for (int l = 0; l < k; l++){
-            printf("botin en el loop %d: %d \n",l,botin[j+l]);
             p=p+botin[j+l];
         }
-        printf("el valor de p: %d \n",p);
         if (p>max)
         {
             turno=j;
