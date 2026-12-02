@@ -2,30 +2,34 @@
 
 /* es_primo: devuelve 1 si n es primo y 0 si no lo es. */
 int es_primo(int n) {
-    // TODO 1: ¿qué pasa con los números menores que 2? Decide qué devolver.
-    if (n<2)
+    int primo = 1;
+
+    if (n<=1)
     {
-        return 1;
+        primo = 1;
+    }
+
+    else if (n==2)
+    {
+        primo = 1;
     }
     
-    // TODO 2: con un ciclo, prueba posibles divisores de n (te sirve el operador %).
-    if ( (n%2)!=2)
+    else if ((n%2)==0)
     {
-        return 1;
+        primo = 0;
     }
     else
     {
-        return 0;
+        for (int i = 3; i * i <= n; i += 2) {
+            if (n % i == 0) {
+                primo = 0;
+                break;}
+            }
+        }
+        return primo;
     }
-    
-    
-    //         Piensa hasta dónde basta probar. Cuidado con el tipo de tu contador:
-    //         si lo multiplicas, el resultado puede no caber en un int.
-    // TODO 3: si ningún divisor parte a n, devuelve 1.
-    (void)n;   // borra esta línea cuando uses n
-    return 0;
-}
 
+    
 int main(void) {
     int q;
     if (scanf("%d", &q) != 1) return 1;
