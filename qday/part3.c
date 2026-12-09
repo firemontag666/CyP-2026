@@ -5,17 +5,12 @@ long long potencia_mod(long long base, long long exp, long long mod){
         while (exp >= 1) {
             if (exp & 1) {
                 res = (res  * base) % mod;
-                exp--; 
-            }
+                exp--; }
             else {
                 base = (base * base) % mod;
                 exp /= 2;
-            }
-        }
-        return res;
-
-}
-
+            }}
+        return res;}
 int main(void) {
     int q;
     printf("q(cuantas potencias) ");
@@ -24,7 +19,5 @@ int main(void) {
         int base, exp, mod;
         printf("potencia %d: base, exp y mod ",i);
         if (scanf("%d %d %d", &base, &exp, &mod) != 3) return 1;
-        printf("%d^%d mod %d = %d \n",base, exp, mod, potencia_mod(base,exp,mod));
-    }
-    return 0;
-}
+        printf("%d^%d mod %d = %d \n",base, exp, mod, potencia_mod(base,exp,mod));   }
+    return 0;}

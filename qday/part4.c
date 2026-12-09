@@ -23,10 +23,7 @@ int main(void) {
         fgets(imptclave,sizeof(imptclave),stdin);
         printf("mensaje %d: texto (linea completa, con espacios) ");
         fgets(msg,sizeof(msg),stdin);
-        if (sscanf(imptclave,"%d",&k)==1)
-        {
-            k
-        }
+        sscanf(imptclave,"%d",&k);
         
         cifrar(opcion,msg,out,clave,k);
         printf("mensaje %d: %s",i,out);
